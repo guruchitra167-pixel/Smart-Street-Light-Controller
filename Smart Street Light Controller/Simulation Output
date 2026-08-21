@@ -1,0 +1,7 @@
+Time=0  | Night=0 | Motion=0 | Light_ON=0 | Brightness=00
+Time=20 | Night=0 | Motion=0 | Light_ON=0 | Brightness=00
+Time=30 | Night=0 | Motion=1 | Light_ON=0 | Brightness=00
+Time=40 | Night=1 | Motion=0 | Light_ON=1 | Brightness=01
+Time=50 | Night=1 | Motion=1 | Light_ON=1 | Brightness=10
+Time=60 | Night=1 | Motion=0 | Light_ON=1 | Brightness=01
+Time=70 | Night=0 | Motion=0 | Light_ON=0 | Brightness=00
